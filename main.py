@@ -52,7 +52,7 @@ CONFIG_FILE = Path("papi_monitor_config.json")
 # ═══════════════════════════════════════════════════════════════════════════
 #  ✏️  EDIT HERE  —  apna Bot Token aur apni Owner Chat ID yahan daalo
 # ═══════════════════════════════════════════════════════════════════════════
-BOT_TOKEN = ""          # <-- apna bot token yahan paste karo (ya env BOT_TOKEN)
+BOT_TOKEN = "8837355078:AAG_z3KXOlOV9dyk5RDjawk3Zu0vqPA1VEU"          # <-- apna bot token yahan paste karo (ya env BOT_TOKEN)
 OWNER_CHAT_ID = ""      # <-- apni chat id / channel (jahan har naya firebase report aayega)
 # ═══════════════════════════════════════════════════════════════════════════
 
@@ -439,7 +439,7 @@ def status_text() -> str:
         f"📡 Monitor    : {'🟢 RUNNING' if CONFIG.get('running') else '🔴 STOPPED'}\n"
         f"⏱️ Poll       : every {POLL_SECONDS}s\n"
         "━━━━━━━━━━━━━━━\n"
-        "💖 LOVE YOU ❤️"
+        "💖 LODU AMAN ❤️"
     )
 
 
@@ -843,7 +843,7 @@ async def cmd_id(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 
 
 def main() -> None:
-    token = BOT_TOKEN.strip() or os.getenv("BOT_TOKEN", "8966515962:AAFMw0XXYuFo6s1DGbvGj8Ghj3YkO70Pcuk").strip()
+    token = BOT_TOKEN.strip() or os.getenv("BOT_TOKEN", "8736975992:AAG-J5hfo2MpxS4fcrR9o6vfkg3YCqrE2Rs").strip()
     if not token:
         raise SystemExit("Set BOT_TOKEN at the top of the file (or BOT_TOKEN env var).")
 
